@@ -1,5 +1,7 @@
-# Variáveis de ambiente e segredos (NUNCA enviar para o GitHub)
+# Variáveis de ambiente e segredos (Não enviar para o GitHub)
 .env
+serviceAccountKey.json
+server/*firebase-adminsdk*.json
 
 # Dependências (Node.js e Python)
 node_modules/

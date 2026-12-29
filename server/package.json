@@ -1,0 +1,16 @@
+{
+  "name": "event-registration-server",
+  "version": "1.0.0",
+  "description": "Backend para registo de participantes, pagamentos Stripe (sandbox) e gestão do evento",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "firebase-admin": "^13.0.0",
+    "stripe": "^17.5.0"
+  }
+}
