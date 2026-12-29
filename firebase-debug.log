@@ -1,0 +1,20 @@
+[debug] [2026-12-03T21:50:32.747Z] ----------------------------------------------------------------------
+[debug] [2026-12-03T21:50:32.754Z] Command:       D:\Program Files\nodejs\node.exe C:\Users\paulo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-12-03T21:50:32.755Z] CLI Version:   15.38.1
+[debug] [2026-12-03T21:50:32.755Z] Platform:      win32
+[debug] [2026-12-03T21:50:32.755Z] Node Version:  v26.7.0
+[debug] [2026-12-03T21:50:32.756Z] Detected Agent: unknown
+[debug] [2026-12-03T21:50:32.756Z] Time:          Thu Dec 03 2026 21:50:32 GMT+0000 (Western European Standard Time)
+[debug] [2026-12-03T21:50:32.756Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\Paulo Tavares\Faculdade\UAL\3 Ano\1 Semestre\DW\event-registration-application
+
