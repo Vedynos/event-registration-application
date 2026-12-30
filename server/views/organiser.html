@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Organizador | SuperIA 2027</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-bar">
+            <div class="brand-group">
+                <a href="https://autonoma.pt/" target="_blank" rel="noopener noreferrer" class="institution-link" aria-label="Universidade Autónoma de Lisboa">
+                    <img src="/assets/logo-ual.png" alt="Universidade Autónoma de Lisboa" class="institution-logo">
+                </a>
+                <span class="brand-divider" aria-hidden="true"></span>
+                <h2 class="institution">SuperIA 2027 — Painel do Organizador</h2>
+            </div>
+            <nav class="header-nav">
+                <span id="organiser-user" class="organiser-user"></span>
+                <a href="/" class="nav-link">Página do Evento</a>
+                <button type="button" id="logout-btn" class="secondary-btn">Terminar Sessão</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container dashboard-main">
+        <section class="summary-grid" aria-label="Resumo das inscrições">
+            <article class="summary-card">
+                <span class="summary-label">Total de Inscrições</span>
+                <strong id="stat-total" class="summary-value">0</strong>
+            </article>
+            <article class="summary-card">
+                <span class="summary-label">Inscrições Pagas</span>
+                <strong id="stat-paid" class="summary-value stat-paid">0</strong>
+            </article>
+            <article class="summary-card">
+                <span class="summary-label">Aguardando Pagamento</span>
+                <strong id="stat-pending" class="summary-value stat-pending">0</strong>
+            </article>
+            <article class="summary-card">
+                <span class="summary-label">Total Pago (Teste)</span>
+                <strong id="stat-revenue" class="summary-value">0,00 €</strong>
+            </article>
+        </section>
+
+        <section class="table-section">
+            <div class="table-toolbar">
+                <div class="toolbar-filters">
+                    <input
+                        type="search"
+                        id="search-input"
+                        class="toolbar-input"
+                        placeholder="Pesquisar por nome ou email..."
+                        aria-label="Pesquisar por nome ou email"
+                    >
+                    <select id="status-filter" class="toolbar-select" aria-label="Filtrar por estado de pagamento">
+                        <option value="all">Todos os estados</option>
+                        <option value="paid">Apenas pagos</option>
+                        <option value="pending">Apenas pendentes</option>
+                    </select>
+                </div>
+                <div class="toolbar-actions">
+                    <button type="button" id="refresh-btn" class="secondary-btn">Atualizar</button>
+                    <button type="button" id="export-csv-btn" class="primary-small-btn">Exportar CSV</button>
+                </div>
+            </div>
+
+            <div id="dashboard-feedback" class="feedback-box hidden" role="alert"></div>
+
+            <div class="table-wrapper">
+                <table class="registrations-table">
+                    <thead>
+                        <tr>
+                            <th>Nome Completo</th>
+                            <th>Email</th>
+                            <th>Data de Registo</th>
+                            <th>Estado de Pagamento</th>
+                            <th>Data de Pagamento</th>
+                        </tr>
+                    </thead>
+                    <tbody id="registrations-tbody">
+                        <tr>
+                            <td colspan="5" class="empty-cell">A carregar inscrições...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2027 Departamento de Engenharia Informática - UAL. Projeto Académico.</p>
+        </div>
+    </footer>
+
+    <script src="/js/organiser.js"></script>
+</body>
+</html>

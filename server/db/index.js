@@ -1,7 +1,13 @@
+/**
+ * server/db/index.js
+ * Responsável pela ligação do servidor à base de dados Firebase (Cloud Firestore)
+ * através do Firebase Admin SDK, usando a chave privada local (serviceAccountKey.json).
+ */
 const fs = require('fs');
 const path = require('path');
 const admin = require('firebase-admin');
 
+// Inicializa a app do Firebase Admin (apenas uma vez) e devolve a instância do Firestore
 function initFirebase() {
     if (admin.apps.length > 0) {
         return admin.firestore();
@@ -28,6 +34,7 @@ function initFirebase() {
 
 const db = initFirebase();
 
+// Efetua uma leitura leve para validar a ligação ao Firestore no arranque e no healthcheck
 async function initDatabase() {
     await db.collection('registrations').limit(1).get();
 }
