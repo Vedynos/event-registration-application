@@ -8,8 +8,18 @@
 </head>
 <body>
     <header>
-        <div class="container">
-            <h2 class="institution">Universidade Autónoma de Lisboa</h2>
+        <div class="container header-bar">
+            <a href="https://autonoma.pt/" target="_blank" rel="noopener noreferrer" class="institution-link" aria-label="Universidade Autónoma de Lisboa">
+                <img src="/assets/logo-ual.png" alt="Universidade Autónoma de Lisboa" class="institution-logo">
+            </a>
+            <nav class="header-nav">
+                <span id="admin-session-badge" class="admin-session-badge hidden" title="Tem sessão iniciada como organizador">
+                    <span class="admin-status-dot" aria-hidden="true"></span>
+                    <span>Sessão ativa: <strong id="header-admin-name">admin</strong></span>
+                </span>
+                <a href="/organiser" id="organiser-nav-link" class="nav-link">Área do Organizador</a>
+                <button type="button" id="header-logout-btn" class="logout-small-btn hidden">Terminar Sessão</button>
+            </nav>
         </div>
     </header>
 
@@ -21,10 +31,19 @@
             </div>
         </section>
 
+        <div class="container">
+            <div id="payment-banner" class="payment-banner hidden" role="status" aria-live="polite">
+                <span id="payment-banner-text"></span>
+                <button type="button" id="close-banner" class="banner-close" aria-label="Fechar aviso">&times;</button>
+            </div>
+        </div>
+
         <section class="details container">
             <div class="description">
                 <h3>Sobre a Conferência</h3>
-                <p>A Conferência SuperIA reúne as mentes mais brilhantes do mundo tecnológico para debater a transição da IA restrita para a Inteligência Artificial Geral (AGI). Durante este evento, serão abordados os impactos profundos na engenharia de software, na economia global e os desafios de alinhamento ético que as futuras redes neuronais enfrentarão.</p>
+                <p>A <strong>Conferência SuperIA 2027</strong> promove uma reflexão aprofundada sobre o futuro da <strong>Inteligência Artificial Geral (AGI)</strong>, analisando a transição dos atuais modelos especializados para sistemas com capacidades cognitivas amplas. Ao longo do encontro serão debatidos os avanços na investigação científica, a transformação da engenharia de software, o impacto económico e laboral e os desafios críticos de segurança, governação e alinhamento ético.</p>
+                <p>O painel reúne quatro figuras de referência mundial na área da Inteligência Artificial — <strong>Sam Altman</strong> (OpenAI), <strong>Demis Hassabis</strong> (Google DeepMind), <strong>Yann LeCun</strong> (Meta) e <strong>Fei-Fei Li</strong> (Stanford HAI) — proporcionando perspetivas complementares entre indústria, investigação científica e impacto humano. A <strong>moderação dos debates será conduzida pelos professores da Universidade Autónoma de Lisboa</strong>, garantindo um diálogo rigoroso, crítico e próximo da comunidade académica.</p>
+                <p>No encerramento do evento, está prevista uma <strong>sessão de perguntas abertas ao público presente</strong> no auditório, oferecendo aos participantes a oportunidade de colocar questões diretamente aos oradores convidados e aprofundar os temas em discussão.</p>
             </div>
             
             <div class="info-card">
@@ -43,22 +62,61 @@
         <section class="speakers container">
             <h3>Oradores Convidados</h3>
             <div class="speakers-grid">
-                <div class="speaker">
-                    <h4>Sam Altman</h4>
-                    <p>CEO, OpenAI</p>
-                </div>
-                <div class="speaker">
-                    <h4>Demis Hassabis</h4>
-                    <p>CEO, Google DeepMind</p>
-                </div>
-                <div class="speaker">
-                    <h4>Yann LeCun</h4>
-                    <p>Chief AI Scientist, Meta</p>
-                </div>
-                <div class="speaker">
-                    <h4>Fei-Fei Li</h4>
-                    <p>Co-Diretora do Stanford Human-Centered AI Institute</p>
-                </div>
+                <article class="speaker" tabindex="0">
+                    <div class="speaker-photo-wrapper">
+                        <img src="assets/sam-altman.jpeg" alt="Sam Altman" class="speaker-photo">
+                        <div class="speaker-bio-overlay">
+                            <h4>Sam Altman</h4>
+                            <p>Empreendedor e CEO da OpenAI, impulsionou a adoção global da IA generativa com o lançamento do ChatGPT e dos modelos GPT. Aborda o futuro da computação e a governação da AGI.</p>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h4>Sam Altman</h4>
+                        <p>CEO, OpenAI</p>
+                    </div>
+                </article>
+
+                <article class="speaker" tabindex="0">
+                    <div class="speaker-photo-wrapper">
+                        <img src="assets/demis-hassabis.jpeg" alt="Demis Hassabis" class="speaker-photo">
+                        <div class="speaker-bio-overlay">
+                            <h4>Demis Hassabis</h4>
+                            <p>Cofundador da DeepMind e Prémio Nobel da Química (2024) pelo desenvolvimento do AlphaFold. Explora como a IA acelera descobertas científicas na biologia, medicina e novos materiais.</p>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h4>Demis Hassabis</h4>
+                        <p>CEO, Google DeepMind</p>
+                    </div>
+                </article>
+
+                <article class="speaker" tabindex="0">
+                    <div class="speaker-photo-wrapper">
+                        <img src="assets/yann-lecun.jpeg" alt="Yann LeCun" class="speaker-photo">
+                        <div class="speaker-bio-overlay">
+                            <h4>Yann LeCun</h4>
+                            <p>Pioneiro do deep learning e vencedor do Prémio Turing (2018), criador das redes neuronais convolucionais. Defensor da IA de código aberto e de arquiteturas baseadas em modelos do mundo.</p>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h4>Yann LeCun</h4>
+                        <p>Chief AI Scientist, Meta</p>
+                    </div>
+                </article>
+
+                <article class="speaker" tabindex="0">
+                    <div class="speaker-photo-wrapper">
+                        <img src="assets/fei-fei-li.jpeg" alt="Fei-Fei Li" class="speaker-photo">
+                        <div class="speaker-bio-overlay">
+                            <h4>Fei-Fei Li</h4>
+                            <p>Referência mundial em visão computacional e criadora do ImageNet, catalisador da revolução moderna da IA. Foca-se na inteligência espacial e no desenvolvimento ético centrado no ser humano.</p>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h4>Fei-Fei Li</h4>
+                        <p>Co-Diretora do Stanford Human-Centered AI Institute</p>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
@@ -93,8 +151,38 @@
 
             <div id="form-feedback" class="feedback-box hidden"></div>
 
+            <button type="button" id="resume-payment-btn" class="resume-btn hidden">Retomar Pagamento (50,00 €)</button>
             <button type="submit" id="submit-btn" class="cta-button">Registar e Avançar para Pagamento</button>
         </form>
+    </dialog>
+
+    <!-- Janela Modal de Confirmação de Pagamento -->
+    <dialog id="confirmation-modal" class="modal confirmation-modal">
+        <div class="modal-header">
+            <h2 class="confirmation-title">&#10003; Inscrição Confirmada</h2>
+            <button type="button" id="close-confirmation-modal" class="close-btn" aria-label="Fechar">&times;</button>
+        </div>
+
+        <p class="confirmation-greeting">
+            Exmo.(a) Sr./Sr.ª <strong id="confirm-name">Participante</strong>, obrigado por se inscrever na
+            <strong>Conferência SuperIA 2027 — Universidade Autónoma de Lisboa</strong>.
+        </p>
+
+        <div class="confirmation-details">
+            <ul>
+                <li><strong>Email:</strong> <span id="confirm-email">—</span></li>
+                <li><strong>Referência da Inscrição:</strong> <span id="confirm-ref">—</span></li>
+                <li><strong>Data do Evento:</strong> 25 de Abril de 2027</li>
+                <li><strong>Local:</strong> Auditório Principal, Univ. Autónoma de Lisboa</li>
+                <li><strong>Pagamento:</strong> 50,00 € (Confirmado — ambiente de teste)</li>
+            </ul>
+        </div>
+
+        <p class="confirmation-note">
+            Caso pretenda algum esclarecimento adicional, por favor contacte a Universidade Autónoma de Lisboa através dos canais próprios da instituição.
+        </p>
+
+        <button type="button" id="confirm-ok-btn" class="cta-button">Fechar</button>
     </dialog>
 
     <script src="js/app.js"></script>

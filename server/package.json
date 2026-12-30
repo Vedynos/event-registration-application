@@ -4,7 +4,8 @@
   "description": "Backend para registo de participantes, pagamentos Stripe (sandbox) e gestão do evento",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "hash-password": "node scripts/hash-password.js"
   },
   "dependencies": {
     "dotenv": "^16.4.7",

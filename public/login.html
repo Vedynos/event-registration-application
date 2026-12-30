@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login do Organizador | SuperIA 2027</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-bar">
+            <a href="https://autonoma.pt/" target="_blank" rel="noopener noreferrer" class="institution-link" aria-label="Universidade Autónoma de Lisboa">
+                <img src="/assets/logo-ual.png" alt="Universidade Autónoma de Lisboa" class="institution-logo">
+            </a>
+            <nav class="header-nav">
+                <a href="/" class="nav-link">Voltar ao Evento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-main container">
+        <section class="auth-card">
+            <h1>Área do Organizador</h1>
+            <p class="auth-subtitle">Inicie sessão para consultar as inscrições e o estado dos pagamentos.</p>
+
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="username">Utilizador</label>
+                    <input type="text" id="username" name="username" autocomplete="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Palavra-passe</label>
+                    <input type="password" id="password" name="password" autocomplete="current-password" required>
+                </div>
+
+                <div id="login-feedback" class="feedback-box hidden" role="alert"></div>
+
+                <button type="submit" id="login-btn" class="cta-button">Entrar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2027 Departamento de Engenharia Informática - UAL. Projeto Académico.</p>
+        </div>
+    </footer>
+
+    <script src="/js/login.js"></script>
+</body>
+</html>
